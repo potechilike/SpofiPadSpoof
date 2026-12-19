@@ -28,7 +28,7 @@ chmod 644 "$DEST/SpofiPadSpoof.plist" layout/DEBIAN/control
 
 find layout -type d -exec chmod 755 {} +
 
-DEB="1.0.3_com.muse.spofipadspoof_iphoneos-arm.deb"
+DEB="1.0.4_com.muse.spofipadspoof_iphoneos-arm.deb"
 dpkg-deb -Zgzip --root-owner-group --build layout "$DEB"
 
 echo "Built: $DEB"

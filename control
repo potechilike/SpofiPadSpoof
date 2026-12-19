@@ -1,6 +1,6 @@
 Package: com.muse.spofipadspoof
 Name: SpofiPadSpoof
-Version: 1.0.3
+Version: 1.0.4
 Architecture: iphoneos-arm
 Description: Spoof Spotify into iPad mode on iOS 7!
  [Overview]
@@ -15,4 +15,5 @@ Description: Spoof Spotify into iPad mode on iOS 7!
 Maintainer: Muse [AI] & potechilike <portkyouyuu@gmail.com>
 Author: Muse [AI] & potechilike
 Section: Tweaks
-Depends: mobilesubstrate
+Depends: mobilesubstrate, firmware (>= 7.0), firmware (<< 7.2)
+Depiction: https://potechilike.github.io/repo/depictions/com.muse.spofipadspoof.html
